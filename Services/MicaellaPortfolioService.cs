@@ -23,7 +23,7 @@ public class MicaellaPortfolioService : IMicaellaPortfolioService
             {
                 PhotoPath = "~/images/micaella/Daguman_Profile.jpg",
                 PhotoAlt = "Micaella Daguman",
-                Heading = "hello, world.",
+                Heading = "hello, world!",
                 Intro = new List<TextPart>
                 {
                     new() { Text = "I'm " },
