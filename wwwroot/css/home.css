@@ -1,0 +1,17 @@
+*{box-sizing:border-box}
+body{margin:0;padding:40px 16px;min-height:100vh;background:#f4f2f3;font-family:Inter,Arial,sans-serif;color:#202024}
+.home{max-width:760px;margin:0 auto;padding:56px 7%;background:#fff;text-align:center;box-shadow:0 5px 24px rgba(38,11,18,.19)}
+.eyebrow{font-size:9px;letter-spacing:.15em;color:#888;margin:0 0 22px}
+.home h1{margin:0 0 18px;font-size:clamp(34px,7vw,56px);line-height:1;font-weight:300;letter-spacing:-2.5px}
+.home h1 strong{font-weight:700}
+.lead{font-size:11px;color:#777;margin:0 0 36px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{display:block;text-decoration:none;color:inherit;text-align:left;padding:26px 22px;border:1px solid #eee;border-radius:14px;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-3px);box-shadow:0 8px 22px rgba(0,0,0,.08)}
+.card h2{margin:14px 0 8px;font-size:22px;font-weight:600;letter-spacing:-.8px}
+.card p{margin:0 0 18px;font-size:10px;line-height:1.7;color:#777}
+.card-link{font-size:10px;color:#269bd1}
+.dot{display:block;width:26px;height:26px;border-radius:50%}
+.dot-blue{background:#83c9ec}
+.dot-pink{background:#f4a6c6}
+@media(max-width:560px){body{padding:0}.home{box-shadow:none}.cards{grid-template-columns:1fr}}

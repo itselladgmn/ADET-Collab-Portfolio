@@ -1,0 +1,22 @@
+@model ProfileModel
+
+<header style="padding:28px 0 40px">
+  <h1>My <em>profile</em></h1>
+</header>
+
+<div class="info" aria-label="Basic info">
+  <div><small>Full name</small><span>@Model.FullName</span></div>
+  <div><small>Program/Year</small><span>@Model.Program</span></div>
+  <div><small>School</small><span>@Model.School</span></div>
+</div>
+
+<section id="about">
+  <h2>About <em>me</em></h2>
+  <p>@Model.About</p>
+</section>
+
+<section id="contact">
+  <h2>Let’s <em>talk</em></h2>
+  <p>Want to work together or say hi?</p>
+  <a class="pill" href="mailto:@Model.Email">Email me</a>
+</section>

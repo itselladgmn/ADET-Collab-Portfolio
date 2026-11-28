@@ -1,0 +1,16 @@
+@model PortfolioViewModel
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/micaella.css" asp-append-version="true" />
+}
+
+<main class="sheet about-sheet" id="top">
+    <partial name="_Nav" model="Model.Navigation" />
+    <partial name="_About" model="Model.About" />
+    <partial name="_Contact" model="Model.Contact" />
+    <partial name="_Footer" model="Model" />
+</main>
+
+@section Scripts {
+    <script src="~/js/micaella.js" asp-append-version="true"></script>
+}

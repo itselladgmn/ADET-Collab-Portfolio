@@ -1,0 +1,11 @@
+@model ProfileModel
+
+<header class="hero" id="top">
+  <img class="me" alt="Photo of @Model.FullName" src="~/images/rhianne/rhianne.jpg">
+  <div>
+    <span class="sticker">Hi there!</span>
+    <h1>Hi, I’m <em>@Model.FirstName</em> Joy A. Largo</h1>
+    <p>@Model.Description</p>
+    <a class="pill" asp-controller="Rhianne" asp-action="Profile">View my profile</a>
+  </div>
+</header>

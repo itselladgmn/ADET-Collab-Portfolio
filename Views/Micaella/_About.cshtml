@@ -1,0 +1,33 @@
+@model AboutModel
+
+<section class="about" id="about">
+    <div class="about-photo">
+        <img src="@Url.Content(Model.PhotoPath)" alt="@Model.PhotoAlt" />
+    </div>
+    <div class="about-copy">
+        <h2><span class="highlight blue">@Model.Heading</span></h2>
+        <p class="intro-description">@foreach (var part in Model.Intro) { if (part.Bold) { <strong>@part.Text</strong> } else { <text>@part.Text</text> } }</p>
+
+        <h3>Creative interests</h3>
+        @foreach (var interest in Model.Interests)
+        {
+            <div class="edu"><span class="folder">▰</span><p><b>@interest.Title</b><br />@interest.Description</p></div>
+        }
+
+        <h3>Skills</h3>
+        <div class="skills">
+            @foreach (var skill in Model.Skills)
+            {
+                <span>@skill</span>
+            }
+        </div>
+
+        <h3>Languages</h3>
+        <div class="languages">
+            @foreach (var language in Model.Languages)
+            {
+                <span>@language</span>
+            }
+        </div>
+    </div>
+</section>
