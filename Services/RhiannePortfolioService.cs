@@ -12,7 +12,7 @@ public class RhiannePortfolioService : IRhiannePortfolioService
             FullName = "Rhianne Joy A. Largo",
             FirstName = "Rhianne",
             Description = "I’m a student who enjoys turning ideas into things people can see and use. I like learning new skills and building projects that are simple, clear, and useful.",
-            Program = "Bachelor of Science in Computer Science, 2nd Year",
+            Program = "Bachelor of Science in Computer Science, Sophomore",
             School = "Polytechnic University of the Philippines",
             About = "I am a creative and passionate person who loves baking, exploring new ideas, and learning new things. I enjoy making things that bring joy to others and expressing myself through my creativity.",
             Email = "rhiannelargo2206@gmail.com"
